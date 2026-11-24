@@ -1,0 +1,24 @@
+import { expect } from "@playwright/test";
+export class CartPage{
+
+    constructor(page){
+        this.page = page
+        this.chkOutBtn = page.locator("#checkout")
+
+    }
+
+    async checkCartProduct()
+    {
+    const myProduct = "Sauce Labs Backpack"
+    const cartItem = await this.page.locator(".inventory_item_name").textContent();
+    await expect(cartItem).toEqual(myProduct);
+    console.log("Items are correct in cart")
+    }
+
+    //click checkout button
+    async clickCheckOutButton()
+    {
+    await this.chkOutBtn.click()
+    }
+
+}
