@@ -1,0 +1,3 @@
+Product count: 9
+Product found: Samsung galaxy s7
+Cart message: Product added.

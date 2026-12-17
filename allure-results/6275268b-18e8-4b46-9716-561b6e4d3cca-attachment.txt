@@ -1,0 +1,21 @@
+Product count: 9
+Checking: Samsung galaxy s6
+Checking: Nokia lumia 1520
+Checking: Nexus 6
+Checking: Samsung galaxy s7
+Checking: Iphone 6 32gb
+Checking: Sony xperia z5
+Checking: HTC One M9
+Checking: Sony vaio i5
+Checking: Sony vaio i7
+First product after clicking Next: Samsung galaxy s6
+Product count: 9
+Checking: Samsung galaxy s6
+Checking: Nokia lumia 1520
+Checking: Nexus 6
+Checking: Samsung galaxy s7
+Checking: Iphone 6 32gb
+Checking: Sony xperia z5
+Checking: HTC One M9
+Checking: Sony vaio i5
+Checking: Sony vaio i7

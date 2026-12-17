@@ -1,0 +1,6 @@
+alert
+Sign up successful.
+alert
+User does not exist.
+alert
+User does not exist.

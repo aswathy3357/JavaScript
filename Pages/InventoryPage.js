@@ -79,9 +79,9 @@ export class InventoryPage{
     }
 
     //Add product to cart//
-    async addProductToCart()
+    async addProductToCart(myProduct)
     {
-         const myProduct = "Sauce Labs Backpack"
+         //const myProduct = "Sauce Labs Backpack"
          await this.productCard.first().waitFor({state:"visible"})
             //count products
             const productCount = await this.productCard.count()

@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 
-test('Alert box', async({page})=>{
+test.only('Alert box', async({page})=>{
 
 await page.goto("https://selenium.qabible.in/javascript-alert.php")
 const alertBtn = page.getByRole("Button", {name:"Click me!"})

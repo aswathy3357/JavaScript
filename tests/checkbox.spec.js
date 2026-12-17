@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 
-test("Checkbox", async({page})=>{
+test("Checkbox @Login", async({page})=>{
     await page.goto("https://selenium.qabible.in/index.php")
 
     const inputForm = page.getByRole('link',{name:'Input Form'})

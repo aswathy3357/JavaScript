@@ -1,0 +1,4 @@
+alert
+Sign up successful.
+Invalid login function started
+Invalid login button clicked

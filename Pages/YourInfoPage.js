@@ -9,14 +9,14 @@ export class YourInfoPage{
         this.continueBtn = page.locator("#continue")
     }
 
-    async validateAndFillInfoPage()
+    async validateAndFillInfoPage(firstName,lastName,myZip)
     {
 
     await expect(this.page).toHaveURL("https://www.saucedemo.com/checkout-step-one.html")
     
-    await this.fName.fill("Aswathy")
-    await this.lName.fill("Aneesh")
-    await this.zip.fill("123456")
+    await this.fName.fill(firstName)
+    await this.lName.fill(lastName)
+    await this.zip.fill(myZip)
     }
     
     async clickContinueBtn()

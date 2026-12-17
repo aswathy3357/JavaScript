@@ -1,0 +1,9 @@
+Signup alert: Sign up successful.
+Sign up modal closed
+Logged in successfully
+Alert with invalid username and valid pwd: User does not exist.
+Alert with valid username and invalid pwd: Wrong password.
+Alert with invalid username and invalid pwd: User does not exist.
+9
+Samsung galaxy s7
+Cart message: Product added.

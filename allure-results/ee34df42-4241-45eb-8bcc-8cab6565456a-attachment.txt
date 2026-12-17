@@ -1,0 +1,4 @@
+Signup alert: Sign up successful.
+Sign up modal closed
+Logged in successfully
+Alert with invalid username and valid pwd: User does not exist.

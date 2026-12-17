@@ -1,0 +1,24 @@
+[{
+     "TCID":"001",
+     "uname" : "standard_user",
+     "pwd" : "secret_sauce",
+     "invalidUname" : "hgjbss",
+     "invalidPwd" : "whjwad",
+     "myProduct" : "Sauce Labs Backpack",
+     "firstName" : "Aswathy",
+     "lastName" : "Aneesh",
+     "myZip": "123456"
+},
+
+{
+     "TCID":"002",
+     "uname" : "standard_user",
+     "pwd" : "secret_sauce",
+     "invalidUname" : "hgjbss",
+     "invalidPwd" : "whjwad",
+     "myProduct" : "Sauce Labs Bike Light",
+     "firstName" : "John",
+     "lastName" : "Doe",
+     "myZip": "000000"
+}
+]

@@ -218,7 +218,7 @@ test("Login Test",async({page})=>{
     const item2Price = await page.locator('.cart_item').filter({hasText:myProduct2}).locator('.inventory_item_price').textContent()
     console.log("Cart item price2: "+ item2Price)
 
-    if (myProduct1Price==item1Price||myProduct2Price==item2Price)
+    if (myProduct1Price==item1Price && myProduct2Price==item2Price)
     {
         console.log("Prices in the cart are correct")
     }
@@ -307,7 +307,7 @@ test("Login Test",async({page})=>{
     const chkout2Price = await page.locator('.cart_item').filter({hasText:myProduct2}).locator('.inventory_item_price').textContent()
     console.log("Chkout item price2: "+ chkout2Price)
 
-    if (myProduct1Price==chkout1Price||myProduct2Price==chkout2Price)
+    if (myProduct1Price==chkout1Price && myProduct2Price==chkout2Price)
     {
         console.log("Prices in the checkout are correct")
     }

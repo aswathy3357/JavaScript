@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9019","Prompt box","","2026-12-04","passed","2026-12-04","","Alerts.spec.js","",""
+"","10827","Confirm box","","2026-12-04","passed","2026-12-04","","Alerts.spec.js","",""
+"","9990","Alert box","","2026-12-04","passed","2026-12-04","","Alerts.spec.js","",""

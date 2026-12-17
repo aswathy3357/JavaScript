@@ -17,12 +17,12 @@ export class LoginPage{
         await this.page.goto("https://www.saucedemo.com")
     }
 
-    async validateWrongPassword()
+    async validateWrongPassword(validUsername,invalidPwd)
       {
         //wrong password
         await this.page.reload()
-        await this.username.fill("standard_user")
-        await this.password.fill("dmknfdkf")
+        await this.username.fill(validUsername)
+        await this.password.fill(invalidPwd)
         await expect(this.errorMsg).not.toBeVisible();//error invisible
         await this.loginBtn.click()
         await expect(this.errorMsg).toBeVisible();//error visible
@@ -32,12 +32,12 @@ export class LoginPage{
         //await page.waitForTimeout(1000)
       }
 
-        async validateWrongUserName()
+        async validateWrongUserName(invalidUsername,validPwd)
         {
         //wrong username
           await this.page.reload()
-          await this.username.fill("sjhdjshd")
-          await this.password.fill("secret_sauce")
+          await this.username.fill(invalidUsername)
+          await this.password.fill(validPwd)
           await expect(this.errorMsg).not.toBeVisible();//error invisible
           await this.loginBtn.click()
           await expect(this.errorMsg).toBeVisible();//error visible
@@ -47,11 +47,11 @@ export class LoginPage{
           //await page.waitForTimeout(1000)
         }
 
-    async validateWrongUserNameAndPassword(){
+    async validateWrongUserNameAndPassword(invalidUsername,invalidPwd){
     //wrong username and password
         await this.page.reload()
-        await this.username.fill("sjhdjshd")
-        await this.password.fill("jdhjhdwj")
+        await this.username.fill(invalidUsername)
+        await this.password.fill(invalidPwd)
         await expect(this.errorMsg).not.toBeVisible();//error invisible
         await this.loginBtn.click()
         await expect(this.errorMsg).toBeVisible();//error visible
@@ -61,11 +61,11 @@ export class LoginPage{
         //await page.waitForTimeout(1000)
     }
 
-      async validateNoUserName()
+      async validateNoUserName(validPwd)
       {
             //no username
             await this.page.reload()
-            await this.password.fill("secret_sauce")
+            await this.password.fill(validPwd)
             await expect(this.errorMsg).not.toBeVisible();//error invisible
             await this.loginBtn.click()
             await expect(this.errorMsg).toBeVisible();//error visible
@@ -75,11 +75,11 @@ export class LoginPage{
             //await page.waitForTimeout(1000)
       }
 
-      async validateNoPassword()
+      async validateNoPassword(validUsername)
       {
          //no password
           await this.page.reload()
-          await this.username.fill("standard_user")
+          await this.username.fill(validUsername)
           await expect(this.errorMsg).not.toBeVisible();//error invisible
           await this.loginBtn.click()
           await expect(this.errorMsg).toBeVisible();//error visible
@@ -102,12 +102,12 @@ export class LoginPage{
         //await page.waitForTimeout(1000)
       }
 
-      async validateCorrectUserNameAndPassword()
+      async validateCorrectUserNameAndPassword(validUsername,validPwd)
       {
         //correct username and password
           await this.page.reload()
-          await this.username.fill("standard_user")
-          await this.password.fill("secret_sauce")
+          await this.username.fill(validUsername)
+          await this.password.fill(validPwd)
           await this.page.waitForTimeout(1000)
           await this.loginBtn.click()
       }

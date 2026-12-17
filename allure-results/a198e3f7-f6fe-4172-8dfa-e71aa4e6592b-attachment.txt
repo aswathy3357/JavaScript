@@ -1,0 +1,4 @@
+Login successful
+Product count: 9
+Product found: HTC One M9
+Cart message: Product added.

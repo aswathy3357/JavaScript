@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 
-test ("Download File", async({page})=>{
+test ("Download File @File", async({page})=>{
 
     await page.goto("https://demoqa.com/upload-download")
     const downloadBtn = page.locator('#downloadButton')
@@ -17,7 +17,7 @@ test ("Download File", async({page})=>{
     await page.waitForTimeout(3000)
 })
 
-test("Upload file", async({page})=>{
+test("Upload file @File", async({page})=>{
 
     await page.goto("https://demoqa.com/upload-download")
     const uploadBtn = page.locator("#uploadFile")
@@ -28,7 +28,7 @@ test("Upload file", async({page})=>{
     await page.waitForTimeout(3000)
 })
 
-test.only("Upload my excel file", async({page})=>{
+test("Upload my excel file", async({page})=>{
 
     await page.goto("https://demoqa.com/upload-download")
     const myuploadBtn = page.locator("#uploadFile")

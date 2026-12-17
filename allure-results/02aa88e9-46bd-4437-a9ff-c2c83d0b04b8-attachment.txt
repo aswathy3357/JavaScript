@@ -1,0 +1,11 @@
+Invalid login function started
+Username: aswathysmdhjshd
+Password: 123
+Login button visible: true
+Login modal visible: true
+Invalid login button clicked
+alert
+User does not exist.
+Dialog triggered
+alert
+User does not exist.

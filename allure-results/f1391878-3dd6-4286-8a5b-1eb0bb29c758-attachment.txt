@@ -1,0 +1,24 @@
+Login successful
+Product count: 9
+Checking: Samsung galaxy s6
+Checking: Nokia lumia 1520
+Checking: Nexus 6
+Checking: Samsung galaxy s7
+Checking: Iphone 6 32gb
+Checking: Sony xperia z5
+Checking: HTC One M9
+Checking: Sony vaio i5
+Checking: Sony vaio i7
+Products on next page: [
+  'Apple monitor 24',
+  'MacBook air',
+  'Dell i7 8gb',
+  '2017 Dell 15.6 Inch',
+  'ASUS Full HD',
+  'MacBook Pro'
+]
+Product count: 6
+Checking: Apple monitor 24
+Checking: MacBook air
+Product found: MacBook air
+Cart message: Product added.

@@ -1,0 +1,11 @@
+Login successful
+Product count: 9
+Checking: Samsung galaxy s6
+Checking: Nokia lumia 1520
+Checking: Nexus 6
+Checking: Samsung galaxy s7
+Checking: Iphone 6 32gb
+Checking: Sony xperia z5
+Checking: HTC One M9
+Product found: HTC One M9
+Cart message: Product added.

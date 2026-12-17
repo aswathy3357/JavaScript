@@ -1,0 +1,2 @@
+{ token: 'ffa62a396e3cc6b' }
+Create token status is 200

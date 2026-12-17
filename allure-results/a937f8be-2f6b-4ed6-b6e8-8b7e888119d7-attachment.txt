@@ -1,0 +1,24 @@
+APIResponse: 200 OK
+  Date: Wed, 09 Dec 2026 15:27:58 GMT
+  Content-Type: application/json; charset=utf-8
+  Transfer-Encoding: chunked
+  Connection: keep-alive
+  access-control-allow-credentials: true
+  Cache-Control: max-age=43200
+  etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+  expires: -1
+  pragma: no-cache
+  vary: Origin, Accept-Encoding
+  x-content-type-options: nosniff
+  x-powered-by: Express
+  x-ratelimit-limit: 3600000
+  x-ratelimit-remaining: 3599544
+  x-ratelimit-reset: 1791949795
+  Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pxYMFd4yYW8JlqQQZycpHORmWFYuLtMqOFaENFN9p3qtsolZ5V2yKXTZhz%2BI6iG8I2Nl%2BvlnsRXICkyZ5VNYIcvnV7g4B9%2B%2FWCnc1zuXiSz%2By3DBjxIaeGYab0D%2BB2hPnAX3ApDRjFSEBHRs0ul3ECCMIfHvOAz4Eh%2FQ"}]}
+  Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+  Age: 25623
+  cf-cache-status: HIT
+  Content-Encoding: br
+  Server: cloudflare
+  CF-RAY: a67509779f2666b5-AMS
+  alt-svc: h3=":443"; ma=86400

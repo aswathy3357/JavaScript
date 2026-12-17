@@ -1,0 +1,23 @@
+Product count: 9
+Checking: Samsung galaxy s6
+Checking: Nokia lumia 1520
+Checking: Nexus 6
+Checking: Samsung galaxy s7
+Checking: Iphone 6 32gb
+Checking: Sony xperia z5
+Checking: HTC One M9
+Checking: Sony vaio i5
+Checking: Sony vaio i7
+Current URL: https://demoblaze.com/index.html
+All product names: []
+First product after Next: Samsung galaxy s6
+Product count: 9
+Checking: Samsung galaxy s6
+Checking: Nokia lumia 1520
+Checking: Nexus 6
+Checking: Samsung galaxy s7
+Checking: Iphone 6 32gb
+Checking: Sony xperia z5
+Checking: HTC One M9
+Checking: Sony vaio i5
+Checking: Sony vaio i7

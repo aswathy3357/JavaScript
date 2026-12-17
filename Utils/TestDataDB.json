@@ -1,0 +1,11 @@
+[{
+     "TCID":"001",
+     "newusername":"AswathyDarshan36",
+     "newpassword":"123456",
+     "validuname" : "aswathyp",
+     "invaliduname":"aswathysmdhjshd",
+     "validpwd" : "123",
+     "invalidpwd":"876",
+     "myProduct": "HTC One M9"
+}
+]

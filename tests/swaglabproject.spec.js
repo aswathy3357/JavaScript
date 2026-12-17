@@ -161,6 +161,7 @@ test("Login Test",async({page})=>{
     await expect(page).toHaveURL("https://www.saucedemo.com/cart.html")
     await page.waitForTimeout(1000)
 
+    //await page.pause()
     //Your cart page
     const cartItem = await page.locator(".inventory_item_name").textContent();
     await expect(cartItem).toEqual(myProduct);

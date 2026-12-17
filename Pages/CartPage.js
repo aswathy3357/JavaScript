@@ -7,9 +7,9 @@ export class CartPage{
 
     }
 
-    async checkCartProduct()
+    async checkCartProduct(myProduct)
     {
-    const myProduct = "Sauce Labs Backpack"
+    //const myProduct = "Sauce Labs Backpack"
     const cartItem = await this.page.locator(".inventory_item_name").textContent();
     await expect(cartItem).toEqual(myProduct);
     console.log("Items are correct in cart")

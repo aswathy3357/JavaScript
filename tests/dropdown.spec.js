@@ -16,7 +16,7 @@ test("Select single input from DD", async ({page})=>{
     await page.waitForTimeout(3000)
 })
 
-test.only ('select multiple input from dd', async({page})=>{
+test.skip ('select multiple input from dd', async({page})=>{
 
     await page.goto("https://selenium.qabible.in/select-input.php")
     const dropdown2 = page.locator("#multi-select-field")

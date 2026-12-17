@@ -5,27 +5,46 @@ import { CartPage } from '../Pages/CartPage';
 import { YourInfoPage } from '../Pages/YourInfoPage';
 import { CheckOutPage } from '../Pages/CheckoutPage';
 import { CompletePage } from '../Pages/CompletePage';
+import { PageManager } from '../Pages/PageManager';
+import testData from "../Utils/TestData.json" with {"type":"json"}
 
+//converting json object to javascript object
+//const testObj = JSON.stringify(testData);
+//const obj = JSON.parse(testObj);
 
-test("Swag Labs Test",async({page})=>{
+for (const obj of testData)
+{
+test(`Swag Labs Test ${obj.TCID}`,async({page})=>{
 
     test.setTimeout(50000);
     
+
+    const pageManager = new PageManager(page)
+
+    const loginPage = pageManager.getLoginPage()
+    const inventoryPage = pageManager.getInventoryPage()
+    const cartPage = pageManager.getCartPage()
+    const infoPage = pageManager.getYourInfoPage()
+    const chkoutPage = pageManager.getCheckOutPage()
+    const completePage = pageManager.getCompletePage()
+    
+
+    
 ///////////LOGIN PAGE////////////////////////////////////
-    const loginPage = new LoginPage(page)
+    
 
     await loginPage.navigatePage()
-    await loginPage.validateNoPassword()
-    await loginPage.validateNoUserName()
+    await loginPage.validateNoPassword(obj.uname)
+    await loginPage.validateNoUserName(obj.pwd)
     await loginPage.validateNoUserNameAndPassword()
-    await loginPage.validateWrongPassword()
-    await loginPage.validateWrongUserName()
-    await loginPage.validateWrongUserNameAndPassword()
-    await loginPage.validateCorrectUserNameAndPassword()
+    await loginPage.validateWrongPassword(obj.uname,obj.invalidPwd)
+    await loginPage.validateWrongUserName(obj.invalidUname,obj.pwd)
+    await loginPage.validateWrongUserNameAndPassword(obj.invalidUname,obj.invalidPwd)
+    await loginPage.validateCorrectUserNameAndPassword(obj.uname,obj.pwd)
 //////////LOGIN PAGE END/////////////////////////////////
 
 ///////////INVENTORY PAGE////////////////////////////////
-    const inventoryPage = new InventoryPage(page)
+    
 
     await inventoryPage.inventoryPageCheck()
     await inventoryPage.countProduct()
@@ -41,7 +60,7 @@ test("Swag Labs Test",async({page})=>{
     await page.waitForTimeout(1000)
 
    //Add products to cart
-    await inventoryPage.addProductToCart()
+    await inventoryPage.addProductToCart(obj.myProduct)
     await page.waitForTimeout(1000)
 
    //Click cart button
@@ -51,26 +70,26 @@ test("Swag Labs Test",async({page})=>{
     
 
 ///////////////YOUR CART PAGE////////////////////////////////////     
-    const cartPage = new CartPage(page)
-    await cartPage.checkCartProduct()
+    
+    await cartPage.checkCartProduct(obj.myProduct)
     await page.waitForTimeout(1000)
     await cartPage.clickCheckOutButton()
 ///////////////YOUR CART PAGE END////////////////////////////////
 
 ////YOUR INFORMATION PAGE////////////////////////////////////////
-    const infoPage = new YourInfoPage(page)
-    await infoPage.validateAndFillInfoPage()
+    
+    await infoPage.validateAndFillInfoPage(obj.firstName,obj.lastName,obj.myZip)
     await page.waitForTimeout(2000)
     await infoPage.clickContinueBtn() 
 /////YOUR INFORMATION PAGE END//////////////////////////////////
 
 /////Checkout Overview Page/////////////////////////////////////
-    const chkoutPage = new CheckOutPage(page)
+    
     await chkoutPage.validateAndClickFinish()
 /////Checkout Overview Page END/////////////////////////////////
 
 ///////Checkout Complete page//////////////////////////////////
-    const completePage = new CompletePage(page)
+    
     await completePage.validateURLAndThankYouAndBackHome()
 ///////Checkout Complete page END//////////////////////////////
     
@@ -82,3 +101,4 @@ test("Swag Labs Test",async({page})=>{
     await loginPage.logout()
     await page.waitForTimeout(1000)
 })
+}

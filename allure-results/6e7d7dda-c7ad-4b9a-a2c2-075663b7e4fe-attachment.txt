@@ -1,0 +1,3 @@
+Product count: 9
+Product count: 9
+Product not found in both pages

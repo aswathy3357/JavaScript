@@ -1,0 +1,2 @@
+Signup alert: Sign up successful.
+Invalid login alert: User does not exist.
